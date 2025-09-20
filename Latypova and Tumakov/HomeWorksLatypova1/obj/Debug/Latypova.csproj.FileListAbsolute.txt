@@ -1,0 +1,2 @@
+C:\СИ ШАРП\Latypova\Latypova\obj\Debug\Latypova.csproj.AssemblyReference.cache
+C:\СИ ШАРП\Latypova\Latypova\obj\Debug\Latypova.csproj.CoreCompileInputs.cache
